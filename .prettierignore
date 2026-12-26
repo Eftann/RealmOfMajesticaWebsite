@@ -1,0 +1,4 @@
+dist
+public/pack
+src/data/weapons.json
+pnpm-lock.yaml

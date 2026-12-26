@@ -1,0 +1,1507 @@
+[
+  {
+    "id": "darkin_scythe",
+    "name": "Darkin Scythe",
+    "type": "scythe",
+    "accent": "#d7265b",
+    "isNew": true,
+    "modernOnly": true,
+    "notOn": [
+      "diamond_axe",
+      "diamond_hoe",
+      "diamond_pickaxe",
+      "diamond_spear"
+    ]
+  },
+  {
+    "id": "master_sword",
+    "name": "Master Sword",
+    "type": "sword",
+    "accent": "#37d7c3",
+    "isNew": true,
+    "modernOnly": true,
+    "notOn": [
+      "diamond_axe",
+      "diamond_hoe",
+      "diamond_pickaxe",
+      "diamond_spear"
+    ]
+  },
+  {
+    "id": "moonlight_greatsword",
+    "name": "Moonlight Greatsword",
+    "type": "sword",
+    "accent": "#7bd7bb",
+    "isNew": true,
+    "modernOnly": true,
+    "notOn": [
+      "diamond_axe",
+      "diamond_hoe",
+      "diamond_pickaxe",
+      "diamond_spear"
+    ]
+  },
+  {
+    "id": "crucible_sword",
+    "name": "Crucible Sword",
+    "type": "sword",
+    "accent": "#d72c40",
+    "isNew": true,
+    "modernOnly": true,
+    "notOn": [
+      "diamond_axe",
+      "diamond_hoe",
+      "diamond_pickaxe",
+      "diamond_spear"
+    ]
+  },
+  {
+    "id": "stormscale",
+    "name": "Stormscale",
+    "type": "polearm",
+    "accent": "#d79543",
+    "isNew": true,
+    "modernOnly": true,
+    "notOn": [
+      "diamond_axe",
+      "diamond_hoe",
+      "diamond_pickaxe",
+      "diamond_spear"
+    ]
+  },
+  {
+    "id": "wraithfang",
+    "name": "Wraithfang",
+    "type": "sword",
+    "accent": "#26cad7",
+    "isNew": true,
+    "modernOnly": true,
+    "notOn": [
+      "diamond_axe",
+      "diamond_hoe",
+      "diamond_pickaxe",
+      "diamond_spear"
+    ]
+  },
+  {
+    "id": "caelestis",
+    "name": "Caelestis",
+    "type": "sword",
+    "accent": "#d7bf73",
+    "isNew": true,
+    "modernOnly": true,
+    "notOn": [
+      "diamond_axe",
+      "diamond_hoe",
+      "diamond_pickaxe",
+      "diamond_spear"
+    ]
+  },
+  {
+    "id": "molten_edge",
+    "name": "Molten Edge",
+    "type": "axe",
+    "accent": "#d76f14",
+    "isNew": true,
+    "modernOnly": true,
+    "notOn": [
+      "diamond_axe",
+      "diamond_hoe",
+      "diamond_pickaxe",
+      "diamond_spear"
+    ]
+  },
+  {
+    "id": "darkin_blade",
+    "name": "Darkin Blade",
+    "type": "sword",
+    "accent": "#d7253a",
+    "isNew": true,
+    "modernOnly": true,
+    "notOn": [
+      "diamond_axe",
+      "diamond_hoe",
+      "diamond_pickaxe",
+      "diamond_spear"
+    ]
+  },
+  {
+    "id": "riftmane",
+    "name": "Riftmane",
+    "type": "sword",
+    "accent": "#5ed7cb",
+    "isNew": true,
+    "modernOnly": true,
+    "notOn": [
+      "diamond_axe",
+      "diamond_hoe",
+      "diamond_pickaxe",
+      "diamond_spear"
+    ]
+  },
+  {
+    "id": "frostfall",
+    "name": "Frostfall",
+    "type": "hammer",
+    "accent": "#5ea3d7",
+    "isNew": true,
+    "modernOnly": true,
+    "notOn": [
+      "diamond_axe",
+      "diamond_hoe",
+      "diamond_pickaxe",
+      "diamond_spear"
+    ]
+  },
+  {
+    "id": "comet_spear",
+    "name": "Comet Spear",
+    "type": "polearm",
+    "accent": "#d7c574",
+    "isNew": true,
+    "modernOnly": true,
+    "notOn": [
+      "diamond_axe",
+      "diamond_hoe",
+      "diamond_pickaxe",
+      "diamond_spear"
+    ]
+  },
+  {
+    "id": "nights_edge_item",
+    "name": "Night's Edge",
+    "type": "sword",
+    "accent": "#a524d7",
+    "isNew": true,
+    "modernOnly": true,
+    "notOn": [
+      "diamond_axe",
+      "diamond_hoe",
+      "diamond_pickaxe",
+      "diamond_spear"
+    ]
+  },
+  {
+    "id": "livyatan",
+    "name": "Livyatan",
+    "type": "axe",
+    "accent": "#d79f4f",
+    "isNew": true,
+    "modernOnly": true,
+    "notOn": [
+      "diamond_axe",
+      "diamond_hoe",
+      "diamond_pickaxe",
+      "diamond_spear"
+    ]
+  },
+  {
+    "id": "soulpyre",
+    "name": "Soul Pyre",
+    "type": "axe",
+    "accent": "#41c6d7",
+    "isNew": true,
+    "modernOnly": true,
+    "notOn": [
+      "diamond_axe",
+      "diamond_hoe",
+      "diamond_pickaxe",
+      "diamond_spear"
+    ]
+  },
+  {
+    "id": "freyr_sword",
+    "name": "Freyr Sword",
+    "type": "sword",
+    "accent": "#10d7c4",
+    "isNew": true,
+    "modernOnly": true,
+    "notOn": [
+      "diamond_axe",
+      "diamond_hoe",
+      "diamond_pickaxe",
+      "diamond_spear"
+    ]
+  },
+  {
+    "id": "bloodwake",
+    "name": "Bloodwake",
+    "type": "sword",
+    "accent": "#d70a09",
+    "isNew": true,
+    "modernOnly": true,
+    "notOn": [
+      "diamond_axe",
+      "diamond_hoe",
+      "diamond_pickaxe",
+      "diamond_spear"
+    ]
+  },
+  {
+    "id": "emberlash",
+    "name": "Emberlash",
+    "type": "sword",
+    "accent": "#d75c15",
+    "isNew": true,
+    "modernOnly": true,
+    "notOn": [
+      "diamond_axe",
+      "diamond_hoe",
+      "diamond_pickaxe",
+      "diamond_spear"
+    ]
+  },
+  {
+    "id": "infernal_rouge",
+    "name": "Infernal Rouge",
+    "type": "katana",
+    "accent": "#d70a2c",
+    "isNew": true,
+    "modernOnly": true,
+    "notOn": [
+      "diamond_axe",
+      "diamond_hoe",
+      "diamond_pickaxe",
+      "diamond_spear"
+    ]
+  },
+  {
+    "id": "guts_sword",
+    "name": "Dragon Slayer",
+    "type": "sword",
+    "accent": "#bdc6d7",
+    "isNew": true,
+    "modernOnly": true,
+    "notOn": [
+      "diamond_axe",
+      "diamond_hoe",
+      "diamond_pickaxe",
+      "diamond_spear"
+    ]
+  },
+  {
+    "id": "dawnbreaker",
+    "name": "Dawnbreaker",
+    "type": "sword",
+    "accent": "#d7c576",
+    "isNew": true,
+    "modernOnly": true,
+    "notOn": [
+      "diamond_axe",
+      "diamond_hoe",
+      "diamond_pickaxe",
+      "diamond_spear"
+    ]
+  },
+  {
+    "id": "soulkeeper",
+    "name": "Soul Keeper",
+    "type": "hammer",
+    "accent": "#3a95d7",
+    "isNew": true,
+    "modernOnly": true,
+    "notOn": [
+      "diamond_axe",
+      "diamond_hoe",
+      "diamond_pickaxe",
+      "diamond_spear"
+    ]
+  },
+  {
+    "id": "dragonslayer_swordspear",
+    "name": "Dragonslayer Swordspear",
+    "type": "polearm",
+    "accent": "#d7b16f",
+    "isNew": true,
+    "modernOnly": true,
+    "notOn": [
+      "diamond_axe",
+      "diamond_hoe",
+      "diamond_pickaxe",
+      "diamond_spear"
+    ]
+  },
+  {
+    "id": "bloodthirster",
+    "name": "Bloodthirster",
+    "type": "sword",
+    "accent": "#d70a26",
+    "isNew": true,
+    "modernOnly": true,
+    "notOn": [
+      "diamond_axe",
+      "diamond_hoe",
+      "diamond_pickaxe",
+      "diamond_spear"
+    ]
+  },
+  {
+    "id": "shadowsting",
+    "name": "Shadowsting",
+    "type": "sword",
+    "accent": "#d7c471",
+    "isNew": true,
+    "modernOnly": true,
+    "notOn": [
+      "diamond_axe",
+      "diamond_hoe",
+      "diamond_pickaxe",
+      "diamond_spear"
+    ]
+  },
+  {
+    "id": "dawnquiver",
+    "name": "Dawnquiver",
+    "type": "sword",
+    "accent": "#d7c88b",
+    "isNew": true,
+    "modernOnly": true,
+    "notOn": [
+      "diamond_axe",
+      "diamond_hoe",
+      "diamond_pickaxe",
+      "diamond_spear"
+    ]
+  },
+  {
+    "id": "moonveil",
+    "name": "Moonveil",
+    "type": "katana",
+    "accent": "#bdc6d7",
+    "isNew": true,
+    "modernOnly": true,
+    "notOn": [
+      "diamond_axe",
+      "diamond_hoe",
+      "diamond_pickaxe",
+      "diamond_spear"
+    ]
+  },
+  {
+    "id": "skofnung",
+    "name": "Skofnung",
+    "type": "sword",
+    "accent": "#a4b4d7",
+    "isNew": true,
+    "modernOnly": true,
+    "notOn": [
+      "diamond_axe",
+      "diamond_hoe",
+      "diamond_pickaxe",
+      "diamond_spear"
+    ]
+  },
+  {
+    "id": "silver_sword",
+    "name": "Silver Sword",
+    "type": "sword",
+    "accent": "#bdc6d7",
+    "isNew": true,
+    "modernOnly": true,
+    "notOn": [
+      "diamond_axe",
+      "diamond_hoe",
+      "diamond_pickaxe",
+      "diamond_spear"
+    ]
+  },
+  {
+    "id": "sting",
+    "name": "Sting",
+    "type": "dagger",
+    "accent": "#d7ad8e",
+    "isNew": true,
+    "modernOnly": true,
+    "notOn": [
+      "diamond_axe",
+      "diamond_hoe",
+      "diamond_pickaxe",
+      "diamond_spear"
+    ]
+  },
+  {
+    "id": "draugr",
+    "name": "Draugr Blade",
+    "type": "sword",
+    "accent": "#bdc6d7",
+    "isNew": true,
+    "modernOnly": true,
+    "notOn": [
+      "diamond_axe",
+      "diamond_hoe",
+      "diamond_pickaxe",
+      "diamond_spear"
+    ]
+  },
+  {
+    "id": "requiem_of_hell",
+    "name": "Requiem of the Ninth Abyss",
+    "type": "scythe",
+    "accent": "#00d7a0",
+    "isNew": false,
+    "modernOnly": true,
+    "notOn": []
+  },
+  {
+    "id": "excalibur",
+    "name": "True Excalibur",
+    "type": "sword",
+    "accent": "#0ec6d7",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "creationsplitter",
+    "name": "Creation Splitter",
+    "type": "sword",
+    "accent": "#d70f35",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "enigma",
+    "name": "Enigma",
+    "type": "sword",
+    "accent": "#2fd77e",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "awakened_lichblade",
+    "name": "Awakened Lichblade",
+    "type": "sword",
+    "accent": "#79d7c8",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "soulrender",
+    "name": "Soulrender",
+    "type": "scythe",
+    "accent": "#bdc6d7",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "soulstealer",
+    "name": "Soul Stealer",
+    "type": "dagger",
+    "accent": "#32d7a0",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "ribboncleaver",
+    "name": "Ribbon Cleaver",
+    "type": "sword",
+    "accent": "#d7255b",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "waxweaver",
+    "name": "Waxweaver",
+    "type": "sword",
+    "accent": "#d79943",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "brimstone_claymore",
+    "name": "Brimstone Claymore",
+    "type": "sword",
+    "accent": "#d76b28",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "righteous_relic",
+    "name": "Righteous Relic",
+    "type": "sword",
+    "accent": "#d7c87a",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "whisperwind",
+    "name": "Whisperwind",
+    "type": "katana",
+    "accent": "#d7220f",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "magiscythe",
+    "name": "Magi Scythe",
+    "type": "scythe",
+    "accent": "#d7c674",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "stars_edge",
+    "name": "Star's Edge",
+    "type": "exotic",
+    "accent": "#4bd0d7",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "stormbringer",
+    "name": "Storm Bringer",
+    "type": "sword",
+    "accent": "#d79a4b",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "wickpiercer",
+    "name": "Wickpiercer",
+    "type": "polearm",
+    "accent": "#d7963e",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "watcher_claymore",
+    "name": "Watcher Claymore",
+    "type": "sword",
+    "accent": "#5d3ad7",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "watching_warglaive",
+    "name": "Watching Warglaive",
+    "type": "exotic",
+    "accent": "#bdc6d7",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "storms_edge",
+    "name": "Storm's Edge",
+    "type": "exotic",
+    "accent": "#d79947",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "hearthflame",
+    "name": "Hearthflame",
+    "type": "hammer",
+    "accent": "#d7a238",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "icewhisper",
+    "name": "Icewhisper",
+    "type": "axe",
+    "accent": "#73cad7",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "thunderbrand",
+    "name": "Thunderbrand",
+    "type": "polearm",
+    "accent": "#3b7ed7",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "arcanethyst",
+    "name": "Arcanethyst",
+    "type": "polearm",
+    "accent": "#c746d7",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "toxic_longsword",
+    "name": "Plague Longsword",
+    "type": "sword",
+    "accent": "#bdc6d7",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "bramblethorn",
+    "name": "Bramblethorn",
+    "type": "sword",
+    "accent": "#d7353e",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "emberblade",
+    "name": "Emberblade",
+    "type": "sword",
+    "accent": "#d75f21",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "royalrapier",
+    "name": "Royal Rapier",
+    "type": "sword",
+    "accent": "#d7992d",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "bloodedge",
+    "name": "Blood Edge",
+    "type": "sword",
+    "accent": "#9eb1d7",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "aquantic_sacred_blade",
+    "name": "Aquatic Sacred Blade",
+    "type": "sword",
+    "accent": "#33d7ca",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "aquantictrident",
+    "name": "Ocean's Rage",
+    "type": "polearm",
+    "accent": "#2ed7cb",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "sculkscythe",
+    "name": "Sculk Scythe",
+    "type": "scythe",
+    "accent": "#bdc6d7",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "sculksword",
+    "name": "Sculk Sword",
+    "type": "sword",
+    "accent": "#bdc6d7",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "sculkcleaver",
+    "name": "Sculk Cleaver",
+    "type": "sword",
+    "accent": "#9eb0d7",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "mythicblade",
+    "name": "Mythic Blade",
+    "type": "sword",
+    "accent": "#d7c576",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "corruptedmythicblade",
+    "name": "Corrupted Mythic Blade",
+    "type": "sword",
+    "accent": "#d74f82",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "cybernetickatana",
+    "name": "Cybernetic Katana",
+    "type": "katana",
+    "accent": "#d7260b",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "cyberneticsawblade",
+    "name": "Cybernetic Chainsaw Blade",
+    "type": "sword",
+    "accent": "#d7270d",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "cyberneticknife",
+    "name": "Cybernetic Knife",
+    "type": "dagger",
+    "accent": "#d73016",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "divinepunisher",
+    "name": "Divine Punisher",
+    "type": "sword",
+    "accent": "#d7c573",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "divine_reaper",
+    "name": "Divine Reaper",
+    "type": "scythe",
+    "accent": "#d7c472",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "divine_justice",
+    "name": "Divine Justice",
+    "type": "polearm",
+    "accent": "#d7c472",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "pheonixgrace",
+    "name": "Pheonix Grace",
+    "type": "sword",
+    "accent": "#d79c3a",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "soul_collector",
+    "name": "Soul Collector",
+    "type": "scythe",
+    "accent": "#d72f5b",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "soul_devourer",
+    "name": "Soul Devourer",
+    "type": "sword",
+    "accent": "#d73c68",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "mysticalspellblade",
+    "name": "Mystical Spellblade",
+    "type": "sword",
+    "accent": "#d7a865",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "floral_sabre",
+    "name": "Floral Sabre",
+    "type": "sword",
+    "accent": "#d79f4f",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "floral_longsword",
+    "name": "Floral Longsword",
+    "type": "sword",
+    "accent": "#d79e4e",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "moltenblade",
+    "name": "Molten Blade",
+    "type": "katana",
+    "accent": "#d7260e",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "moltensword",
+    "name": "Molten Sword",
+    "type": "sword",
+    "accent": "#d7a043",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "death_knight_sword",
+    "name": "Death Knight's Sword",
+    "type": "sword",
+    "accent": "#5cafd7",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "death_knight_dagger",
+    "name": "Death Knight's Dagger",
+    "type": "dagger",
+    "accent": "#93d2d7",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "chrono_blade",
+    "name": "Chrono Blade",
+    "type": "sword",
+    "accent": "#6cd7c5",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "legendarysword",
+    "name": "Legendary Sword",
+    "type": "sword",
+    "accent": "#d73e3d",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "herosword",
+    "name": "Hero Sword",
+    "type": "sword",
+    "accent": "#1796d7",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "epicsword",
+    "name": "Epic Sword",
+    "type": "sword",
+    "accent": "#5ac4d7",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "sunbreak",
+    "name": "Sunbreak",
+    "type": "polearm",
+    "accent": "#d7a55b",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "demonlordsgreataxe",
+    "name": "Demon Lord's Great Axe",
+    "type": "axe",
+    "accent": "#c861d7",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "demonlordsword",
+    "name": "Demon Lord's Sword",
+    "type": "sword",
+    "accent": "#c54ed7",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "jadehalberd",
+    "name": "Jade Halberd",
+    "type": "polearm",
+    "accent": "#d79e52",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "sentinels_will",
+    "name": "Sentinel's Will",
+    "type": "polearm",
+    "accent": "#d7a150",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "demigodsunholyblade",
+    "name": "Demigod's Unholy Blade",
+    "type": "sword",
+    "accent": "#d7a93d",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "demigodsunholyhalberd",
+    "name": "Demigod's Unholy Halberd",
+    "type": "polearm",
+    "accent": "#d7a83f",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "demoniccleaver",
+    "name": "Demonic Cleaver",
+    "type": "sword",
+    "accent": "#d73f53",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "aciddemon",
+    "name": "Acidic Cleaver",
+    "type": "sword",
+    "accent": "#48d772",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "demonicblade",
+    "name": "Demonic Blade",
+    "type": "sword",
+    "accent": "#d70303",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "bloodydeath",
+    "name": "Bloody Death",
+    "type": "scythe",
+    "accent": "#d71414",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "frostblade",
+    "name": "Frost Blade",
+    "type": "sword",
+    "accent": "#9cd7d2",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "frostaxe",
+    "name": "Frost Axe",
+    "type": "axe",
+    "accent": "#a1d7d3",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "frostscythe",
+    "name": "Frost Scythe",
+    "type": "scythe",
+    "accent": "#96d7d2",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "royalchakram",
+    "name": "Royal Chakram",
+    "type": "exotic",
+    "accent": "#d79b4a",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "amethyst_shuriken",
+    "name": "Amethyst Shuriken",
+    "type": "exotic",
+    "accent": "#d72ed0",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "powerfusehammer",
+    "name": "Power Fuse Hammer",
+    "type": "hammer",
+    "accent": "#d79a49",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "powerfusesword",
+    "name": "Power Fuse Sword",
+    "type": "sword",
+    "accent": "#d7a052",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "dainsleif",
+    "name": "Dainsleif",
+    "type": "sword",
+    "accent": "#d7a059",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "thunderbringer",
+    "name": "Thunder Bringer",
+    "type": "katana",
+    "accent": "#058ed7",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "dark_cleaver",
+    "name": "Dark Cleaver",
+    "type": "sword",
+    "accent": "#bdc6d7",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "dark_blade",
+    "name": "Dark Blade",
+    "type": "sword",
+    "accent": "#bdc6d7",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "muramasa",
+    "name": "Muramasa",
+    "type": "katana",
+    "accent": "#cf4dd7",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "forest_guardian_glaive",
+    "name": "Forest Guardian's Glaive",
+    "type": "polearm",
+    "accent": "#2bd7ab",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "fallengodsword",
+    "name": "Fallen God's Sword",
+    "type": "sword",
+    "accent": "#d71820",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "fallengodspear",
+    "name": "Fallen God's Spear",
+    "type": "polearm",
+    "accent": "#d71920",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "edgeoftheastralplane",
+    "name": "Edge Of The Astral Plane",
+    "type": "sword",
+    "accent": "#d75959",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "ashura_blade",
+    "name": "Ashura's Blade",
+    "type": "sword",
+    "accent": "#d70a09",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "pharaohs_treasure",
+    "name": "Pharaoh's Treasure",
+    "type": "sword",
+    "accent": "#d7c574",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "abominablescythe",
+    "name": "Abominable Scythe",
+    "type": "scythe",
+    "accent": "#d7a156",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "abominableblade",
+    "name": "Abominable Blade",
+    "type": "sword",
+    "accent": "#d7a158",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "abominablegreatsaber",
+    "name": "Abominable Great Saber",
+    "type": "sword",
+    "accent": "#d7a157",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "mjolnir",
+    "name": "Mjolnir",
+    "type": "hammer",
+    "accent": "#d7c16d",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "stop_sign",
+    "name": "Stop Sign",
+    "type": "hammer",
+    "accent": "#d7253b",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "vampiricneedle",
+    "name": "Vampiric Needle",
+    "type": "sword",
+    "accent": "#d71e54",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "silverine_blade",
+    "name": "Silverine Blade",
+    "type": "sword",
+    "accent": "#9aaed7",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "ancient_royal_great_sword",
+    "name": "Ancient Royal Great Sword",
+    "type": "sword",
+    "accent": "#d7c376",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "terrablade",
+    "name": "Terra Blade",
+    "type": "sword",
+    "accent": "#54d771",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "soulharvester",
+    "name": "Soul Harvester",
+    "type": "exotic",
+    "accent": "#acd76e",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "dragonslayingblade",
+    "name": "Dragon Slaying blade",
+    "type": "sword",
+    "accent": "#d77641",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "soulclaws",
+    "name": "Soul Claws",
+    "type": "exotic",
+    "accent": "#48c8d7",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "greenscythe",
+    "name": "Wraith Scythe",
+    "type": "scythe",
+    "accent": "#3dd784",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "souledge",
+    "name": "Soul Edge",
+    "type": "katana",
+    "accent": "#45d7ca",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "tengensblade",
+    "name": "Tengen's Blade",
+    "type": "katana",
+    "accent": "#d7b14e",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "crescentrose",
+    "name": "Crescent Rose",
+    "type": "scythe",
+    "accent": "#d70c0c",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "scissorblade",
+    "name": "Scissor Blade",
+    "type": "exotic",
+    "accent": "#d72020",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "thousanddemondaggers",
+    "name": "Thousand Demon Daggers",
+    "type": "katana",
+    "accent": "#ba9ad7",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "hornetsneedle",
+    "name": "Hornet's Needle",
+    "type": "sword",
+    "accent": "#bdc6d7",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "holymoonlightsword",
+    "name": "Holy Moonlight Sword",
+    "type": "sword",
+    "accent": "#6bd7c3",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "cariansword",
+    "name": "Carian Knight's Sword",
+    "type": "sword",
+    "accent": "#d7a229",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "riversofblood",
+    "name": "Rivers Of Blood",
+    "type": "katana",
+    "accent": "#d73130",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "yoru",
+    "name": "Yoru",
+    "type": "katana",
+    "accent": "#d7c881",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "masamune",
+    "name": "Masamune",
+    "type": "katana",
+    "accent": "#338cd7",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "divineaxerhitta",
+    "name": "Divine Axe Rhitta",
+    "type": "axe",
+    "accent": "#d7ac57",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "cybermantisblade",
+    "name": "Cyber Mantis Blade",
+    "type": "exotic",
+    "accent": "#d76811",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "cyberkatana",
+    "name": "Cyber Katana",
+    "type": "katana",
+    "accent": "#d76c12",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "cybersword",
+    "name": "Cyber Sword",
+    "type": "sword",
+    "accent": "#d75ece",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "katana",
+    "name": "Katana",
+    "type": "katana",
+    "accent": "#d79d4e",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "wakizashi",
+    "name": "Wakizashi",
+    "type": "dagger",
+    "accent": "#d79b4c",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "longsword",
+    "name": "Longsword",
+    "type": "sword",
+    "accent": "#d7c778",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "steelsword",
+    "name": "Steel Sword",
+    "type": "sword",
+    "accent": "#d7c777",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "estoc",
+    "name": "Estoc",
+    "type": "sword",
+    "accent": "#d7c472",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "partisan",
+    "name": "Partisan",
+    "type": "polearm",
+    "accent": "#d78955",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  },
+  {
+    "id": "sabre",
+    "name": "Sabre",
+    "type": "sword",
+    "accent": "#d79f4e",
+    "isNew": false,
+    "modernOnly": false,
+    "notOn": []
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "realmofmajestica",
+  "compatibility_date": "2026-12-01",
+  // There is no "main": Cloudflare only serves the files in dist.
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page",
+  },
+}
