@@ -21,3 +21,35 @@ export const featured = [
   'divineaxerhitta',
   'soul_collector',
 ]
+
+/**
+ * Weapons from games, anime and other media, for the Crossovers filter. They
+ * keep their own type too, so they also show up under Swords, Axes and so on.
+ */
+export const crossovers = [
+  'darkin_scythe',
+  'master_sword',
+  'moonlight_greatsword',
+  'crucible_sword',
+  'darkin_blade',
+  'nights_edge_item',
+  'comet_spear',
+  'infernal_rouge',
+  'guts_sword',
+  'dragonslayer_swordspear',
+  'dawnbreaker',
+  'bloodthirster',
+  'sting',
+  'bloodedge',
+  'tengensblade',
+  'holymoonlightsword',
+  'hornetsneedle',
+  'thousanddemondaggers',
+  'scissorblade',
+  'crescentrose',
+  'cariansword',
+  'riversofblood',
+  'yoru',
+  'masamune',
+  'divineaxerhitta',
+]
