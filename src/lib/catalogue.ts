@@ -1,3 +1,4 @@
+import { crossovers } from '../data/site.ts'
 import data from '../data/weapons.json' with { type: 'json' }
 
 export const typeLabels = {
@@ -12,7 +13,7 @@ export const typeLabels = {
 }
 
 export type WeaponType = keyof typeof typeLabels
-export type Filter = 'all' | 'new' | WeaponType
+export type Filter = 'all' | 'new' | WeaponType | 'crossover'
 
 export interface Weapon {
   id: string
@@ -39,6 +40,7 @@ export const filterLabels: Record<Filter, string> = {
   all: 'All',
   new: 'New',
   ...typeLabels,
+  crossover: 'Crossovers',
 }
 
 export const filters = Object.keys(filterLabels) as Filter[]
@@ -46,12 +48,19 @@ export const filters = Object.keys(filterLabels) as Filter[]
 // "death knights" should find "Death Knight's Sword".
 const plain = (text: string) => text.toLowerCase().replace(/[^a-z0-9 ]/g, '')
 
+const crossoverIds = new Set(crossovers)
+
+function matches(weapon: Weapon, filter: Filter) {
+  if (filter === 'all') return true
+  if (filter === 'new') return weapon.isNew
+  if (filter === 'crossover') return crossoverIds.has(weapon.id)
+  return weapon.type === filter
+}
+
 export function search(query: string, filter: Filter): Weapon[] {
   const words = plain(query).split(' ').filter(Boolean)
   return weapons.filter((weapon) => {
-    if (filter === 'new' && !weapon.isNew) return false
-    if (filter !== 'all' && filter !== 'new' && filter !== weapon.type)
-      return false
+    if (!matches(weapon, filter)) return false
     const text = plain(`${weapon.name} ${weapon.type}`)
     return words.every((word) => text.includes(word))
   })

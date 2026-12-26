@@ -730,7 +730,7 @@ dialog::backdrop {
   color: var(--text-soft);
 }
 
-@media (max-width: 62rem) {
+@media (max-width: 70rem) {
   .filters {
     mask: linear-gradient(to left, transparent, #000 3rem);
     padding-right: 2rem;

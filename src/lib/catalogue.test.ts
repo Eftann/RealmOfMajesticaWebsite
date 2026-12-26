@@ -1,6 +1,6 @@
 import { existsSync, readFileSync } from 'node:fs'
 import { expect, test } from 'vitest'
-import { featured } from '../data/site'
+import { crossovers, featured } from '../data/site'
 import { findWeapon, search, weapons } from './catalogue'
 
 const names = (query: string) => search(query, 'all').map((w) => w.name)
@@ -24,6 +24,12 @@ test('filters narrow a search', () => {
   expect(search('', 'all')).toHaveLength(weapons.length)
   expect(search('', 'new').every((w) => w.isNew)).toBe(true)
   expect(search('soul', 'scythe').every((w) => w.type === 'scythe')).toBe(true)
+})
+
+test('crossovers are listed together and keep their own type', () => {
+  const found = search('', 'crossover')
+  expect(found.map((w) => w.id).sort()).toEqual([...crossovers].sort())
+  expect(search('yoru', 'crossover')).toEqual(search('yoru', 'katana'))
 })
 
 test('ids and names are unique', () => {
