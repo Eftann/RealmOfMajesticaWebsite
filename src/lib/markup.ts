@@ -35,13 +35,6 @@ ${modernOnly ? '<span class="tag-plus" title="Needs Minecraft 1.21.5 or newer">[
 </li>`
 }
 
-function hotbarSlot(id: string, index: number) {
-  const weapon = findWeapon(id)
-  if (!weapon)
-    throw new Error(`Featured weapon "${id}" is not in the catalogue`)
-  return `<li><button type="button" data-hotbar="${id}" aria-label="${escape(weapon.name)}" aria-pressed="${index === 0}"><img src="${thumbnail(id)}" alt="" width="560" height="560" /></button></li>`
-}
-
 const first = findWeapon(featured[0])!
 
 const values: Record<string, string> = {
@@ -56,7 +49,6 @@ const values: Record<string, string> = {
   firstName: escape(first.name),
   firstGlow: first.accent,
   firstImage: thumbnail(first.id),
-  hotbar: featured.map(hotbarSlot).join('\n'),
   filters: filters
     .map(
       (filter) =>

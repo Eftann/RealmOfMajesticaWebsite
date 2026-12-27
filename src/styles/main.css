@@ -264,7 +264,7 @@ img {
 
 .hero-show {
   display: grid;
-  grid-template-rows: minmax(0, 1fr) auto auto;
+  grid-template-rows: minmax(0, 1fr) auto;
   justify-items: center;
   height: min(86svh, 54rem);
 }
@@ -285,51 +285,6 @@ img {
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.3em;
-}
-
-/* Drawn like the game's hotbar: joined slots, with a bright selected one. */
-.hotbar {
-  display: flex;
-  max-width: 100%;
-  margin-top: 0.5rem;
-  border: 3px solid #0c0b0d;
-  background: #0c0b0d;
-}
-
-.hotbar li {
-  flex: 0 1 4rem;
-  min-width: 0;
-}
-
-.hotbar button {
-  position: relative;
-  display: block;
-  width: 100%;
-  border: 3px solid;
-  border-color: #5b5552 #37322f #37322f #5b5552;
-  background: rgb(33 31 33 / 0.9);
-}
-
-.hotbar button:hover {
-  background: var(--plate-high);
-}
-
-.hotbar button[aria-pressed='true'] {
-  z-index: 1;
-  border-color: var(--text);
-  outline: 3px solid var(--text);
-  outline-offset: -1px;
-}
-
-.hotbar button:focus-visible {
-  z-index: 2;
-  outline: 3px solid var(--gold);
-  outline-offset: 2px;
-}
-
-.hotbar img {
-  width: 100%;
-  height: auto;
 }
 
 /* Armoury */
@@ -806,10 +761,6 @@ dialog::backdrop {
 
   .hero-actions .btn {
     width: 100%;
-  }
-
-  .hotbar button {
-    border-width: 2px;
   }
 
   .help {

@@ -10,7 +10,7 @@ export const site = {
   discord: 'https://discord.gg/GmKrkXAY83',
 }
 
-/** The hero's hotbar, in order. */
+/** The weapons the hero shows in turn, in order. */
 export const featured = [
   'requiem_of_hell',
   'excalibur',
@@ -23,33 +23,36 @@ export const featured = [
 ]
 
 /**
- * Weapons from games, anime and other media, for the Crossovers filter. They
- * keep their own type too, so they also show up under Swords, Axes and so on.
+ * Weapons from games, anime and other media, for the Crossovers filter, with
+ * the work each one comes from. They keep their own type too, so they also show
+ * up under Swords, Axes and so on.
  */
-export const crossovers = [
-  'darkin_scythe',
-  'master_sword',
-  'moonlight_greatsword',
-  'crucible_sword',
-  'darkin_blade',
-  'nights_edge_item',
-  'comet_spear',
-  'infernal_rouge',
-  'guts_sword',
-  'dragonslayer_swordspear',
-  'dawnbreaker',
-  'bloodthirster',
-  'sting',
-  'bloodedge',
-  'tengensblade',
-  'holymoonlightsword',
-  'hornetsneedle',
-  'thousanddemondaggers',
-  'scissorblade',
-  'crescentrose',
-  'cariansword',
-  'riversofblood',
-  'yoru',
-  'masamune',
-  'divineaxerhitta',
-]
+export const crossovers: Record<string, string> = {
+  darkin_scythe: 'League of Legends',
+  master_sword: 'The Legend of Zelda',
+  moonlight_greatsword: 'Dark Souls',
+  crucible_sword: 'DOOM Eternal',
+  darkin_blade: 'League of Legends',
+  nights_edge_item: 'Terraria',
+  comet_spear: 'League of Legends',
+  infernal_rouge: 'Phantom Blade Zero',
+  guts_sword: 'Berserk (anime/manga)',
+  dragonslayer_swordspear: 'Dark Souls III',
+  dawnbreaker: 'Skyrim',
+  bloodthirster: 'League of Legends',
+  moonveil: 'Elden Ring',
+  silver_sword: 'The Witcher',
+  sting: 'The Lord of the Rings',
+  bloodedge: 'Stellar Blade',
+  tengensblade: 'Demon Slayer',
+  holymoonlightsword: 'Bloodborne',
+  hornetsneedle: 'Hollow Knight',
+  thousanddemondaggers: 'Scissor Seven',
+  scissorblade: 'Kill la Kill',
+  crescentrose: 'RWBY',
+  cariansword: 'Elden Ring',
+  riversofblood: 'Elden Ring',
+  yoru: 'One Piece',
+  masamune: 'Final Fantasy',
+  divineaxerhitta: 'The Seven Deadly Sins',
+}

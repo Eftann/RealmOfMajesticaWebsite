@@ -30,7 +30,7 @@
   {
     "id": "moonlight_greatsword",
     "name": "Moonlight Greatsword",
-    "type": "sword",
+    "type": "greatsword",
     "accent": "#7bd7bb",
     "isNew": true,
     "modernOnly": true,
@@ -86,7 +86,7 @@
   {
     "id": "caelestis",
     "name": "Caelestis",
-    "type": "sword",
+    "type": "greatsword",
     "accent": "#d7bf73",
     "isNew": true,
     "modernOnly": true,
@@ -114,7 +114,7 @@
   {
     "id": "darkin_blade",
     "name": "Darkin Blade",
-    "type": "sword",
+    "type": "greatsword",
     "accent": "#d7253a",
     "isNew": true,
     "modernOnly": true,
@@ -128,7 +128,7 @@
   {
     "id": "riftmane",
     "name": "Riftmane",
-    "type": "sword",
+    "type": "greatsword",
     "accent": "#5ed7cb",
     "isNew": true,
     "modernOnly": true,
@@ -170,7 +170,7 @@
   {
     "id": "nights_edge_item",
     "name": "Night's Edge",
-    "type": "sword",
+    "type": "greatsword",
     "accent": "#a524d7",
     "isNew": true,
     "modernOnly": true,
@@ -268,7 +268,7 @@
   {
     "id": "guts_sword",
     "name": "Dragon Slayer",
-    "type": "sword",
+    "type": "greatsword",
     "accent": "#bdc6d7",
     "isNew": true,
     "modernOnly": true,
@@ -352,7 +352,7 @@
   {
     "id": "dawnquiver",
     "name": "Dawnquiver",
-    "type": "sword",
+    "type": "greatsword",
     "accent": "#d7c88b",
     "isNew": true,
     "modernOnly": true,
@@ -445,7 +445,7 @@
   {
     "id": "excalibur",
     "name": "True Excalibur",
-    "type": "sword",
+    "type": "greatsword",
     "accent": "#0ec6d7",
     "isNew": false,
     "modernOnly": false,
@@ -463,7 +463,7 @@
   {
     "id": "enigma",
     "name": "Enigma",
-    "type": "sword",
+    "type": "greatsword",
     "accent": "#2fd77e",
     "isNew": false,
     "modernOnly": false,
@@ -472,7 +472,7 @@
   {
     "id": "awakened_lichblade",
     "name": "Awakened Lichblade",
-    "type": "sword",
+    "type": "greatsword",
     "accent": "#79d7c8",
     "isNew": false,
     "modernOnly": false,
@@ -499,7 +499,7 @@
   {
     "id": "ribboncleaver",
     "name": "Ribbon Cleaver",
-    "type": "sword",
+    "type": "greatsword",
     "accent": "#d7255b",
     "isNew": false,
     "modernOnly": false,
@@ -508,7 +508,7 @@
   {
     "id": "waxweaver",
     "name": "Waxweaver",
-    "type": "sword",
+    "type": "greatsword",
     "accent": "#d79943",
     "isNew": false,
     "modernOnly": false,
@@ -517,7 +517,7 @@
   {
     "id": "brimstone_claymore",
     "name": "Brimstone Claymore",
-    "type": "sword",
+    "type": "greatsword",
     "accent": "#d76b28",
     "isNew": false,
     "modernOnly": false,
@@ -733,7 +733,7 @@
   {
     "id": "mythicblade",
     "name": "Mythic Blade",
-    "type": "sword",
+    "type": "greatsword",
     "accent": "#d7c576",
     "isNew": false,
     "modernOnly": false,
@@ -742,7 +742,7 @@
   {
     "id": "corruptedmythicblade",
     "name": "Corrupted Mythic Blade",
-    "type": "sword",
+    "type": "greatsword",
     "accent": "#d74f82",
     "isNew": false,
     "modernOnly": false,
@@ -778,7 +778,7 @@
   {
     "id": "divinepunisher",
     "name": "Divine Punisher",
-    "type": "sword",
+    "type": "greatsword",
     "accent": "#d7c573",
     "isNew": false,
     "modernOnly": false,
@@ -823,7 +823,7 @@
   {
     "id": "soul_devourer",
     "name": "Soul Devourer",
-    "type": "sword",
+    "type": "greatsword",
     "accent": "#d73c68",
     "isNew": false,
     "modernOnly": false,
@@ -877,7 +877,7 @@
   {
     "id": "death_knight_sword",
     "name": "Death Knight's Sword",
-    "type": "sword",
+    "type": "greatsword",
     "accent": "#5cafd7",
     "isNew": false,
     "modernOnly": false,
@@ -1210,7 +1210,7 @@
   {
     "id": "abominablegreatsaber",
     "name": "Abominable Great Saber",
-    "type": "sword",
+    "type": "greatsword",
     "accent": "#d7a157",
     "isNew": false,
     "modernOnly": false,
@@ -1255,7 +1255,7 @@
   {
     "id": "ancient_royal_great_sword",
     "name": "Ancient Royal Great Sword",
-    "type": "sword",
+    "type": "greatsword",
     "accent": "#d7c376",
     "isNew": false,
     "modernOnly": false,
@@ -1282,7 +1282,7 @@
   {
     "id": "dragonslayingblade",
     "name": "Dragon Slaying blade",
-    "type": "sword",
+    "type": "greatsword",
     "accent": "#d77641",
     "isNew": false,
     "modernOnly": false,
