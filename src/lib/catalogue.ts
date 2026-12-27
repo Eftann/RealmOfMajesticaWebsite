@@ -3,6 +3,7 @@ import data from '../data/weapons.json' with { type: 'json' }
 
 export const typeLabels = {
   sword: 'Swords',
+  greatsword: 'Greatswords',
   katana: 'Katanas',
   dagger: 'Daggers',
   axe: 'Axes',
@@ -34,6 +35,9 @@ const byId = new Map(weapons.map((weapon) => [weapon.id, weapon]))
 export const findWeapon = (id: string | null) =>
   id === null ? undefined : byId.get(id)
 
+/** The game, anime or film a crossover weapon comes from, if known. */
+export const originOf = (id: string) => crossovers[id] ?? null
+
 export const thumbnail = (id: string) => `/pack/thumbs/${id}.webp`
 
 export const filterLabels: Record<Filter, string> = {
@@ -48,12 +52,10 @@ export const filters = Object.keys(filterLabels) as Filter[]
 // "death knights" should find "Death Knight's Sword".
 const plain = (text: string) => text.toLowerCase().replace(/[^a-z0-9 ]/g, '')
 
-const crossoverIds = new Set(crossovers)
-
 function matches(weapon: Weapon, filter: Filter) {
   if (filter === 'all') return true
   if (filter === 'new') return weapon.isNew
-  if (filter === 'crossover') return crossoverIds.has(weapon.id)
+  if (filter === 'crossover') return weapon.id in crossovers
   return weapon.type === filter
 }
 

@@ -79,9 +79,6 @@
         <a class="hero-name" id="hero-name" href="/?weapon={{firstId}}"
           >{{firstName}}</a
         >
-        <ul class="hotbar" aria-label="Featured weapons">
-          {{hotbar}}
-        </ul>
       </div>
     </header>
 
@@ -146,6 +143,10 @@
           <svg class="icon" aria-hidden="true"><use href="#i-copy" /></svg>
         </button>
         <dl>
+          <div id="inspect-origin-row">
+            <dt>Comes from</dt>
+            <dd id="inspect-origin"></dd>
+          </div>
           <dt>Works on</dt>
           <dd>
             Any sword, axe, pickaxe, hoe or spear, plus maces and tridents.

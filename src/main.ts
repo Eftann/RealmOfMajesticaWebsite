@@ -1,6 +1,7 @@
 import { featured } from './data/site'
 import {
   findWeapon,
+  originOf,
   search,
   typeLabels,
   weapons,
@@ -96,13 +97,13 @@ each('[data-filter]', (button) =>
   ),
 )
 
-/* Hero: a hotbar of featured weapons that advances until someone picks one */
+/* Hero: featured weapons in turn, waiting while someone looks at one */
 
 const SECONDS_EACH = 9
 const hero = document.querySelector<HTMLElement>('.hero')!
 const heroViewer = new Viewer($('hero-viewer'))
 let heroIndex = 0
-let picked = matchMedia('(prefers-reduced-motion: reduce)').matches
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches
 
 function feature(index: number) {
   heroIndex = index
@@ -111,24 +112,12 @@ function feature(index: number) {
   const name = $<HTMLAnchorElement>('hero-name')
   name.textContent = weapon.name
   name.href = `/?weapon=${weapon.id}`
-  each('[data-hotbar]', (button) => {
-    button.ariaPressed = String(button.dataset.hotbar === weapon.id)
-  })
   void heroViewer.show(weapon)
 }
 
-each('[data-hotbar]', (button) =>
-  button.addEventListener('click', () => {
-    picked = true
-    feature(featured.indexOf(button.dataset.hotbar!))
-  }),
-)
-hero.querySelector('.hero-show')!.addEventListener('pointerdown', () => {
-  picked = true
-})
 window.setInterval(() => {
   const busy =
-    picked ||
+    still ||
     document.hidden ||
     inspect.open ||
     help.open ||
@@ -164,6 +153,9 @@ function syncInspect() {
   $('inspect-type').textContent = typeLabels[type].replace(/s$/, '')
   $('inspect-name').textContent = name
   $<HTMLInputElement>('anvil-name').value = name
+  const origin = originOf(current.id)
+  $('inspect-origin').textContent = origin
+  $('inspect-origin-row').hidden = origin === null
   $('inspect-version').textContent = modernOnly
     ? '1.21.5 or newer only.'
     : '1.21.5 or newer. Older versions have this skin under a different name.'

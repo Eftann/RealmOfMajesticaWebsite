@@ -1,7 +1,7 @@
 import { existsSync, readFileSync } from 'node:fs'
 import { expect, test } from 'vitest'
 import { crossovers, featured } from '../data/site'
-import { findWeapon, search, weapons } from './catalogue'
+import { findWeapon, originOf, search, weapons } from './catalogue'
 
 const names = (query: string) => search(query, 'all').map((w) => w.name)
 
@@ -28,8 +28,19 @@ test('filters narrow a search', () => {
 
 test('crossovers are listed together and keep their own type', () => {
   const found = search('', 'crossover')
-  expect(found.map((w) => w.id).sort()).toEqual([...crossovers].sort())
+  expect(found.map((w) => w.id).sort()).toEqual(Object.keys(crossovers).sort())
   expect(search('yoru', 'crossover')).toEqual(search('yoru', 'katana'))
+})
+
+test('crossovers name the work they come from, when it is known', () => {
+  expect(originOf('yoru')).toBe('One Piece')
+  expect(originOf('comet_spear')).toBeNull()
+  expect(originOf('caelestis')).toBeNull()
+})
+
+test('greatswords are listed apart from swords', () => {
+  expect(search('dragon slayer', 'greatsword')).toHaveLength(1)
+  expect(search('dragon slayer', 'sword')).toEqual([])
 })
 
 test('ids and names are unique', () => {
