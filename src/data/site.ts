@@ -3,7 +3,7 @@ export const site = {
   description:
     'Spin every weapon skin in the Blades of Majestica resource pack in 3D, and copy the exact anvil name to use it in Minecraft.',
   /** Link previews load their image from here. Change it when the site moves. */
-  url: 'https://realmofmajestica.netlify.app',
+  url: 'https://realmofmajestica.eftannn.workers.dev',
   packVersion: '2.0.2',
   download:
     'https://www.curseforge.com/minecraft/texture-packs/blades-of-majestica',
