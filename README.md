@@ -28,7 +28,7 @@ Once it is connected, every merge to `main` builds and publishes the site. The r
 
 The Worker's name on Cloudflare has to match `name` in `wrangler.jsonc`. You can also run `pnpm run deploy` from your computer, or drop the `dist` folder into the dashboard.
 
-Once the site has its final address, put it in `url` in `src/data/site.ts`. Link previews on Discord and elsewhere load their image from there.
+If the site moves to another address, change `url` in `src/data/site.ts`. Link previews on Discord and elsewhere load their image from there.
 
 ## Where things are
 
