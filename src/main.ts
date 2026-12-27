@@ -154,8 +154,8 @@ function syncInspect() {
   $('inspect-name').textContent = name
   $<HTMLInputElement>('anvil-name').value = name
   const origin = originOf(current.id)
-  $('inspect-origin').textContent = origin
-  $('inspect-origin-row').hidden = origin === null
+  $('inspect-origin').textContent = origin ?? ''
+  $('inspect-origin-row').hidden = !origin
   $('inspect-version').textContent = modernOnly
     ? '1.21.5 or newer only.'
     : '1.21.5 or newer. Older versions have this skin under a different name.'

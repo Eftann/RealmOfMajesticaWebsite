@@ -24,30 +24,26 @@ export const featured = [
 
 /**
  * Weapons from games, anime and other media, for the Crossovers filter, with
- * the work each one comes from. null means it isn't confirmed yet, and the
- * page then leaves it out. They keep their own type too, so they also show up
- * under Swords, Axes and so on.
+ * the work each one comes from. They keep their own type too, so they also show
+ * up under Swords, Axes and so on.
  */
-export const crossovers: Record<string, string | null> = {
+export const crossovers: Record<string, string> = {
   darkin_scythe: 'League of Legends',
   master_sword: 'The Legend of Zelda',
   moonlight_greatsword: 'Dark Souls',
   crucible_sword: 'DOOM Eternal',
   darkin_blade: 'League of Legends',
-  nights_edge_item: null,
-  comet_spear: null,
-  infernal_rouge: null,
+  nights_edge_item: 'Terraria',
+  comet_spear: 'League of Legends',
+  infernal_rouge: 'Phantom Blade Zero',
   guts_sword: 'Berserk (anime/manga)',
   dragonslayer_swordspear: 'Dark Souls III',
-  dawnbreaker: null,
+  dawnbreaker: 'Skyrim',
   bloodthirster: 'League of Legends',
   moonveil: 'Elden Ring',
   silver_sword: 'The Witcher',
   sting: 'The Lord of the Rings',
-  bloodedge: null,
-  mjolnir: 'Marvel / Thor',
-  terrablade: 'Terraria',
-  souledge: 'Soulcalibur',
+  bloodedge: 'Stellar Blade',
   tengensblade: 'Demon Slayer',
   holymoonlightsword: 'Bloodborne',
   hornetsneedle: 'Hollow Knight',

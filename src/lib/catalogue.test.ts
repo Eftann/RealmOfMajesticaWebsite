@@ -32,10 +32,9 @@ test('crossovers are listed together and keep their own type', () => {
   expect(search('yoru', 'crossover')).toEqual(search('yoru', 'katana'))
 })
 
-test('crossovers name the work they come from, when it is known', () => {
+test('only crossovers name the work they come from', () => {
   expect(originOf('yoru')).toBe('One Piece')
-  expect(originOf('comet_spear')).toBeNull()
-  expect(originOf('caelestis')).toBeNull()
+  expect(originOf('caelestis')).toBeUndefined()
 })
 
 test('greatswords are listed apart from swords', () => {

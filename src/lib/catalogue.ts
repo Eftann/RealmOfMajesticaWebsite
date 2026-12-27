@@ -35,8 +35,8 @@ const byId = new Map(weapons.map((weapon) => [weapon.id, weapon]))
 export const findWeapon = (id: string | null) =>
   id === null ? undefined : byId.get(id)
 
-/** The game, anime or film a crossover weapon comes from, if known. */
-export const originOf = (id: string) => crossovers[id] ?? null
+/** The game, anime or film a crossover weapon comes from. */
+export const originOf = (id: string): string | undefined => crossovers[id]
 
 export const thumbnail = (id: string) => `/pack/thumbs/${id}.webp`
 
